@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Hana</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Great+Vibes&display=swap');
+    
+    body {
+      margin: 0;
+      background: #1a0e0e;
+      color: #f5e6c8;
+      font-family: 'Cairo', sans-serif;
+      text-align: center;
+      padding: 30px 15px;
+    }
+    .happy {
+      font-family: 'Great Vibes', cursive;
+      font-size: 28px;
+      color: #d4a373;
+      margin-bottom: 5px;
+    }
+    .name {
+      font-size: 60px;
+      font-weight: 700;
+      background: linear-gradient(45deg, #f6e27a, #d4a373, #f6e27a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(246, 226, 122, 0.5);
+      margin: 5px 0;
+    }
+    .stars {
+      color: #d4a373;
+      font-size: 12px;
+      letter-spacing: 15px;
+      margin: 10px 0;
+    }
+    .arabic-title {
+      font-size: 24px;
+      margin: 15px 0;
+    }
+    audio {
+      width: 90%;
+      max-width: 400px;
+      margin: 20px 0;
+      filter: sepia(20%) saturate(70%) hue-rotate(340deg);
+      border-radius: 30px;
+    }
+    .card {
+      background: rgba(0,0,0,0.3);
+      border: 1px solid #d4a373;
+      border-radius: 8px;
+      padding: 25px 20px;
+      max-width: 500px;
+      margin: 20px auto;
+      line-height: 2;
+      font-size: 16px;
+      text-align: right;
+    }
+    .highlight {
+      color: #f6e27a;
+      font-weight: 700;
+    }
+    .icons {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+  <div class="happy">Happy Birthday</div>
+  <div class="name">HANA</div>
+  <div class="stars">✦ ✦ ✦</div>
+  <div class="arabic-title">🌸 عيد ميلاد سعيد</div>
+
+  <audio controls autoplay loop>      
+  <source src="tamally.mp3" type="audio/mpeg  <source src="tamally.mp3" type="audio/mpeg">
+  المتصفح بتاعك مش بيدعم تشغيل الصوت
+</audio>>
+  المتصفح بتاعك مش بيدعم تشغيل الصوت
+</audio>
+  <div class="card">
+    <div class="icons">💕 🕐</div>
+    <p>
+      كان فيه يوم، أول يوم ثانوي كان في اتنين مختلفين داخلين من نفس الباب يمكن خايفين ،يمكن متحمسين، بس في داخلهم حاجة مش عارفين اسمها.
+    </p>
+    <p>
+      المدرسة ما كانتش بس مبنى وكتب وحصص، كانت المكان اللي <span class="highlight">كبر فيه حاجة</span>، اللي ربط القلوب بعض فوق كل الحدود والمسافات، وأثبت إن الصداقة الحقيقية مش بتتعرف في جواز سفر.
+    </p>
+    <p>
+      سنين من الضحكات جوه الفصل، من الأسرار اللي اتقالت في الكوريدور، من النظرات اللي تعني ألف كلمة من غير ما حد يتكلم، سنين تشهد إن أحسن حاجة حصلت في الثانوي كانت إننا اتقابلنا.
+    </p>
+    <p>
+      عيد ميلادك يا <span class="highlight">هنا</span> مش بس يوم، هو احتفال بكل لحظة حلّت منك الشخص الجميل ده، وبكل خطوة في رحلة لسه في بدايتها بحبك يانوناا 🌸
+    </p>
+  </div>
+</body>
+</html>
